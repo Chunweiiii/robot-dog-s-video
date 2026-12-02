@@ -1,2 +1,2 @@
-# robot-dog-s-video
+# robot-dog-video
 robot dog's video
